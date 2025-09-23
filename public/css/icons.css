@@ -1,0 +1,60 @@
+/* Local Icons CSS - Simplified version to avoid SSL issues */
+
+/* Font Awesome Icons - Essential ones only */
+.fa, .fas, .far, .fal, .fab {
+  font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+}
+
+/* Remix Icons - Essential ones only */
+.ri {
+  font-family: "Remix Icon", sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+}
+
+/* Essential icons used in the site */
+.ri-menu-line:before { content: "☰"; }
+.ri-close-line:before { content: "✕"; }
+.ri-eye-line:before { content: "👁"; }
+.ri-message-3-line:before { content: "💬"; }
+.ri-chat-3-line:before { content: "💬"; }
+.ri-rocket-line:before { content: "🚀"; }
+.ri-calendar-line:before { content: "📅"; }
+.ri-arrow-down-line:before { content: "↓"; }
+.ri-code-s-slash-line:before { content: "💻"; }
+.ri-shield-check-line:before { content: "🛡"; }
+.ri-customer-service-2-line:before { content: "🎧"; }
+.ri-computer-line:before { content: "💻"; }
+.ri-shopping-cart-line:before { content: "🛒"; }
+.ri-line-chart-line:before { content: "📈"; }
+.ri-smartphone-line:before { content: "📱"; }
+.ri-search-line:before { content: "🔍"; }
+.ri-tools-line:before { content: "🔧"; }
+.ri-mail-line:before { content: "✉"; }
+.ri-phone-line:before { content: "📞"; }
+.ri-map-pin-line:before { content: "📍"; }
+.ri-check-line:before { content: "✓"; }
+.ri-check-circle-fill:before { content: "✅"; }
+.ri-error-warning-fill:before { content: "⚠"; }
+.ri-send-plane-fill:before { content: "✈"; }
+.ri-loader-4-line:before { content: "⏳"; }
+.ri-shield-check-fill:before { content: "🛡"; }
+.ri-customer-service-2-fill:before { content: "🎧"; }
+.ri-medal-fill:before { content: "🏅"; }
+.ri-money-dollar-circle-fill:before { content: "💰"; }
+.ri-time-fill:before { content: "⏰"; }
+.ri-star-fill:before { content: "⭐"; }
+.ri-lock-line:before { content: "🔒"; }
+.ri-arrow-down-s-line:before { content: "↓"; }
+.ri-linkedin-fill:before { content: "💼"; }
+.ri-github-fill:before { content: "🐙"; }
+.ri-twitter-fill:before { content: "🐦"; }
+.ri-dribbble-fill:before { content: "🏀"; }

@@ -18,7 +18,7 @@ export default function PortfolioSection() {
       title: 'TechStart Solutions',
       category: 'business',
       description: 'Modern corporate website with lead generation focus',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80',
+      image: '/images/portfolio-1.jpg',
       tech: ['React', 'Node.js', 'MongoDB']
     },
     {
@@ -26,7 +26,7 @@ export default function PortfolioSection() {
       title: 'Fashion Boutique',
       category: 'ecommerce',
       description: 'High-converting e-commerce store with seamless checkout',
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80',
+      image: '/images/portfolio-2.jpg',
       tech: ['HTML5', 'CSS3', 'JavaScript']
     },
     {
@@ -34,7 +34,7 @@ export default function PortfolioSection() {
       title: 'RestaurantPro',
       category: 'business',
       description: 'Restaurant website with online ordering system',
-      image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80',
+      image: '/images/portfolio-3.jpg',
       tech: ['PHP', 'MySQL', 'Bootstrap']
     },
     {
@@ -42,7 +42,7 @@ export default function PortfolioSection() {
       title: 'FitLife Gym',
       category: 'business',
       description: 'Fitness center website with membership management',
-      image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80',
+      image: '/images/portfolio-4.jpg',
       tech: ['React', 'Express', 'PostgreSQL']
     },
     {
@@ -50,7 +50,7 @@ export default function PortfolioSection() {
       title: 'Digital Agency Hub',
       category: 'portfolio',
       description: 'Creative agency portfolio with stunning animations',
-      image: 'https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80',
+      image: '/images/portfolio-5.jpg',
       tech: ['Next.js', 'Tailwind CSS', 'GSAP']
     },
     {
@@ -58,7 +58,7 @@ export default function PortfolioSection() {
       title: 'BeautyStore Online',
       category: 'ecommerce',
       description: 'Beauty products e-commerce with custom features',
-      image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80',
+      image: '/images/portfolio-6.jpg',
       tech: ['Vue.js', 'PHP', 'Stripe API']
     }
   ];
